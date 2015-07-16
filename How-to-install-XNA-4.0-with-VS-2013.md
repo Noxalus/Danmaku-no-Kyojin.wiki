@@ -1,4 +1,4 @@
-**Unfortunately, you have to have VS 2010 installed ([download it here](http://download.microsoft.com/download/4/9/3/493D82B1-363D-4954-A87D-C4B7C5A1C895/vcs_web.exe)) !**
+**Unfortunately, you have to install Visual Studio 2010 (download VS2010 C# Express [here](http://download.microsoft.com/download/4/9/3/493D82B1-363D-4954-A87D-C4B7C5A1C895/vcs_web.exe)) :disappointed:**
 
 ***
 
@@ -14,4 +14,4 @@ Change `<VisualStudio Version="10.0">` by `<VisualStudio Version="12.0">`.
 
 5. You may have to run the command to tells Visual Studio that new extensions are available. If you see an 'access denied' message, try launching the console as an administrator.
 
-`"C:\Program Files (x86)\Microsoft Visual Studio 11.0\Common7\IDE\devenv.exe" /setup`
+`"C:\Program Files (x86)\Microsoft Visual Studio 12.0\Common7\IDE\devenv.exe" /setup`
