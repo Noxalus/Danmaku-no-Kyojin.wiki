@@ -2,7 +2,7 @@
 
 ***
 
-1. First, install [XNA Game Studio 4.0](http://download.microsoft.com/download/E/C/6/EC68782D-872A-4D58-A8D3-87881995CDD4/XNAGS40_setup.exe).
+1. First, install [XNA Game Studio 4.0](http://download.microsoft.com/download/E/C/6/EC68782D-872A-4D58-A8D3-87881995CDD4/XNAGS40_setup.exe) (on _Windows 10_, you need to install [Games For Windows Live](http://download.gfwl.xboxlive.com/content/gfwl-public/redists/production/gfwlivesetup.exe) before).
 
 2. Copy the XNA Game Extension from Visual Studio 2010 to Visual Studio 2015 using (the following command may vary if your installation path is not the default one):
 `xcopy /e "C:\Program Files (x86)\Microsoft Visual Studio 10.0\Common7\IDE\Extensions\Microsoft\XNA Game Studio 4.0" "C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE\Extensions\Microsoft\XNA Game Studio 4.0"`
