@@ -1,3 +1,10 @@
+**Rejoice XNA on VS2015 is completely possible
+Just download the XNA Game Studio 4.04 release for VS2013 from http://msxna.codeplex.com and FOLLOW INSTALL INSTRUCTIONS IN ORDER!!
+Then follow these instructions on the SO post
+http://stackoverflow.com/questions/28008970/how-to-install-xna-in-visual-studio-2015-preview
+XNA VS2015 FTW
+**
+
 **Unfortunately, you have to install Visual Studio 2010 (download VS2010 C# Express [here](http://download.microsoft.com/download/4/9/3/493D82B1-363D-4954-A87D-C4B7C5A1C895/vcs_web.exe)) :disappointed:**
 
 ***
